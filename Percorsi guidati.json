@@ -1,0 +1,52 @@
+[
+  {
+    "Case": 1,
+    "Retest": "Fai riaprire la pagina che prima non si caricava.",
+    "Steps": [
+      {
+        "Id": "inizio",
+        "Title": "Delimita il problema",
+        "Task": "Quale operazione non riesce? Il problema riguarda anche un altro dispositivo?",
+        "Look": "Annota la risposta prima di proseguire.",
+        "Say": "Partiamo dalla connessione di questo PC, poi verifichiamo se il problema è più esteso.",
+        "Next": "controllo"
+      },
+      {
+        "Id": "controllo",
+        "Title": "Verifica locale",
+        "Task": "Esegui ipconfig /all sulla macchina interessata e verifica se c'è un gateway per la scheda in uso.",
+        "Look": "Verifica se la scheda in uso ha un gateway.",
+        "Say": "Partiamo dalla connessione di questo PC, poi verifichiamo se il problema è più esteso.",
+        "Cmd": "ip",
+        "Next": "retest",
+        "BranchLabel": "Il problema persiste",
+        "BranchTo": "ticket"
+      }
+    ]
+  },
+  {
+    "Case": 2,
+    "Retest": "Invia una pagina di prova e chiedi conferma che sia uscita.",
+    "Steps": [
+      {
+        "Id": "inizio",
+        "Title": "Delimita il problema",
+        "Task": "Su quale stampante stai inviando il documento? Succede anche con una pagina di prova?",
+        "Look": "Annota la risposta prima di proseguire.",
+        "Say": "Controlliamo prima la stampante selezionata e lo stato della coda.",
+        "Next": "controllo"
+      },
+      {
+        "Id": "controllo",
+        "Title": "Verifica locale",
+        "Task": "Se la coda non risponde, leggi lo stato dello spooler con sc.exe query Spooler.",
+        "Look": "Leggi se il servizio è in esecuzione.",
+        "Say": "Controlliamo prima la stampante selezionata e lo stato della coda.",
+        "Cmd": "spool",
+        "Next": "retest",
+        "BranchLabel": "Il problema persiste",
+        "BranchTo": "ticket"
+      }
+    ]
+  }
+]
