@@ -1,0 +1,22 @@
+{
+  "Commands": [
+    {
+      "Id": "ip",
+      "Name": "Configurazione di rete",
+      "Where": "Prompt dei comandi",
+      "Command": "ipconfig /all",
+      "Action": "Leggi",
+      "Purpose": "Mostra la configurazione IP delle schede locali.",
+      "Say": "Verifichiamo se la scheda in uso ha una configurazione valida."
+    },
+    {
+      "Id": "spool",
+      "Name": "Stato del servizio di stampa",
+      "Where": "Prompt dei comandi",
+      "Command": "sc.exe query Spooler",
+      "Action": "Leggi",
+      "Purpose": "Legge lo stato del servizio di stampa senza riavviarlo.",
+      "Say": "Controlliamo se il servizio che gestisce la coda è in esecuzione."
+    }
+  ]
+}
