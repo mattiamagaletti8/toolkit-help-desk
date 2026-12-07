@@ -1,0 +1,42 @@
+[
+  {
+    "Number": 1,
+    "Title": "Rete non disponibile",
+    "Category": "Rete",
+    "Words": "internet wifi rete senza connessione",
+    "Ask": "Quale operazione non riesce? Il problema riguarda anche un altro dispositivo?",
+    "Say": "Partiamo dalla connessione di questo PC, poi verifichiamo se il problema è più esteso.",
+    "Steps": [
+      "1. Controlla se Windows mostra una connessione attiva.",
+      "2. Esegui ipconfig /all sulla macchina interessata e verifica se c'è un gateway per la scheda in uso."
+    ],
+    "Alternative": "Se il problema interessa più postazioni, annota quante sono e passa il caso al team di rete.",
+    "Live": "Fai riaprire la pagina che prima non si caricava.",
+    "Ticket": "Annota orario, numero di postazioni coinvolte, controllo svolto ed esito. Non copiare indirizzi completi se non servono.",
+    "Commands": [
+      "ip"
+    ],
+    "Branches": [],
+    "Check": "rete"
+  },
+  {
+    "Number": 2,
+    "Title": "Stampante offline",
+    "Category": "Stampa",
+    "Words": "stampante offline non stampa coda pagina",
+    "Ask": "Su quale stampante stai inviando il documento? Succede anche con una pagina di prova?",
+    "Say": "Controlliamo prima la stampante selezionata e lo stato della coda.",
+    "Steps": [
+      "1. Controlla il nome della stampante e se Windows la mostra online.",
+      "2. Se la coda non risponde, leggi lo stato dello spooler con sc.exe query Spooler."
+    ],
+    "Alternative": "Se il servizio non è in esecuzione o il guasto interessa più persone, inoltra il caso senza riavviare servizi dal toolkit.",
+    "Live": "Invia una pagina di prova e chiedi conferma che sia uscita.",
+    "Ticket": "Segna stampante interessata, ultimo tentativo, stato della coda e prossimo passo.",
+    "Commands": [
+      "spool"
+    ],
+    "Branches": [],
+    "Check": "stampante"
+  }
+]
